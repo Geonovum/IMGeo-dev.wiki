@@ -1,6 +1,7 @@
 Alle issues zijn overgenomen uit het meldingenbeheersysteem van Geonovum en in Github geplaatst. De issues zijn voorzien van een label:
 
 **Type melding**
+
 Dit betreft het soort melding dat is ingediend:
 
 * <a href="/Geonovum/IMGeo2018/labels/Bug" style="color: #332020">Bug</a>
@@ -9,6 +10,7 @@ Dit betreft het soort melding dat is ingediend:
  Het issue betreft een verbetersuggestie zijnde aanpassing of uitbreiding voor de BGT|IMGeo standaarden.
 
 **Onderdeel BGT|IMGeostandaarden**
+
 Dit betreft op welk onderdeel van de BGT|IMGeo standaarden deze melding is ingediend:
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AInformatiemodel" >Informatiemodel</a> Het issue heeft betrekking op het informatiemodel in de BGT en/IMGeo catalogus.
@@ -19,7 +21,8 @@ Dit betreft op welk onderdeel van de BGT|IMGeo standaarden deze melding is inged
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AVoorbeeldbestand" >Voorbeeldbestand</a> Het issue heeft betrekking op een BGT voorbeeldbestand zoals gepubliceerd in de toolkit van BGT|IMGeo op de website van Geonovum.
 
-Thema's
+**Thema's**
+
 Dit betreft binnen welke themawerksessie het issue is besproken:
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AInrichtingselementen" >Inrichtingselementen</a> Het issue is gerelateerd aan (de werksessie met) het thema Inrichtingselementen.
