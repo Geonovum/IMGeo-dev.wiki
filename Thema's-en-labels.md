@@ -27,7 +27,7 @@ Dit betreft binnen welke themawerksessie het issue is besproken:
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AInrichtingselementen" >Inrichtingselementen</a> Het issue is gerelateerd aan (de werksessie met) het thema Inrichtingselementen.
 
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3APanden en overige bouwwerken" >Panden en overige bouwwerken</a> Het issue is gerelateerd aan (de werksessie met) het thema Panden en overige bouwwerken.
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3A%22Panden+en+overige+bouwwerken%22" >Panden en overige bouwwerken</a> Het issue is gerelateerd aan (de werksessie met) het thema Panden en overige bouwwerken.
 
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3ATerreindelen" >Terreindelen</a> Het issue is gerelateerd aan (de werksessie met) het thema Terreindelen en ondersteunende wegdelen.
@@ -36,8 +36,4 @@ Dit betreft binnen welke themawerksessie het issue is besproken:
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AWater" >Water</a> Het issue is gerelateerd aan (de werksessie met) het thema Water.
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AWegen" >Wegen</a> Het issue is gerelateerd aan (de werksessie met) het thema Wegen.
-
-
-heeft betrekking op een BGT voorbeeldbestand zoals gepubliceerd in de toolkit van BGT|IMGeo op de website van Geonovum.
-
 
