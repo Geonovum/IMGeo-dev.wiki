@@ -15,7 +15,9 @@ Dit betreft het soort melding dat is ingediend:
 
 * <a href="/Geonovum/IMGeo2018/labels/Bug" style="color: #332020">Bug</a>
  Het issue betreft een geconstateerde fout in de BGT|IMGeo standaarden.
+
 of
+
 * <a href="/Geonovum/IMGeo2018/labels/Wens" style="color: #332020">Wens</a>
  Het issue betreft een verbetersuggestie zijnde aanpassing of uitbreiding voor de BGT|IMGeo standaarden.
 
