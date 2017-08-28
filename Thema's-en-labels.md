@@ -9,7 +9,7 @@ De inhoud van Mantis is als volgt overgenomen:
 
 De issues zijn voorzien van de volgende labels:
 
-** Type melding (Mantis: categorie)**
+**Type melding (Mantis: categorie)**
 
 Dit betreft het soort melding dat is ingediend:
 
