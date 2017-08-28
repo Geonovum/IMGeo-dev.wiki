@@ -43,10 +43,6 @@ of
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22" >StUF-Geo IMGeo berichtschema</a> Het issue heeft betrekking op StUF-Geo IMGeo berichtschema.
 
-of
-
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AVoorbeeldbestand" >Voorbeeldbestand</a> Het issue heeft betrekking op een BGT voorbeeldbestand zoals gepubliceerd in de toolkit van BGT|IMGeo op de website van Geonovum.
-
 **Thema**
 
 Dit betreft binnen welke themawerksessie het issue is besproken:
