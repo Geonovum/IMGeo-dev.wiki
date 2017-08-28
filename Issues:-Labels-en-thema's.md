@@ -1,12 +1,3 @@
-Alle issues zijn overgenomen uit het meldingenbeheersysteem (Mantis) van Geonovum en in Github geplaatst. 
-
-De inhoud van Mantis is als volgt overgenomen:
-
-* In de Github-titel is de Mantis-samenvatting en tussen-haakjes het Mantis-id opgenomen.
-* In de Github-inhoud is de Mantis-beschrijving.
-* In een label is de Mantis-IMGeo-onderdeel opgenomen.
-* In een label is de Mantis-categorie opgenomen.
-
 De issues zijn voorzien van de volgende labels:
 
 **Type melding (Mantis: categorie)**
