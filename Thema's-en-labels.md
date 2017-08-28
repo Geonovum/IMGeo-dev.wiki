@@ -13,11 +13,19 @@ Dit betreft het soort melding dat is ingediend:
 
 Dit betreft op welk onderdeel van de BGT|IMGeo standaarden deze melding is ingediend:
 
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AInformatiemodel" >Informatiemodel</a> Het issue heeft betrekking op het informatiemodel in de BGT en/IMGeo catalogus.
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AInformatiemodel" >Informatiemodel</a> Het issue heeft betrekking eisen en regels van het informatiemodel in de BGT en IMGeo catalogus.
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AObjectenhandboek" >Objectenhandboek</a> Het issue heeft betrekking op de afbakeningsregels zoals opgenomen in het objectenhandboek.
 
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3ABerichtstandaard" >Schema/Berichtstandaard</a> Het issue heeft betrekking op het IMGeo ADE CityGML of StUF-Geo IMGeo schema.
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3A"LV-BGT+berichtenverkeer" >LV-BGT  berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het LV-BGT berichtenverkeer (aka verticaal koppelvlak).
+
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3A"Geo-BOR+berichtenverkeer" >Geo-BOR berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het Geo-BOR berichtenverkeer (aka horizontaal koppelvlak).
+
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22" >StUF-Geo IMGeo berichtschema</a> Het issue heeft betrekking op StUF-Geo IMGeo berichtschema.
+
+
+
+
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AVoorbeeldbestand" >Voorbeeldbestand</a> Het issue heeft betrekking op een BGT voorbeeldbestand zoals gepubliceerd in de toolkit van BGT|IMGeo op de website van Geonovum.
 
