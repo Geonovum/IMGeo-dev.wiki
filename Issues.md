@@ -1,4 +1,6 @@
-De issues in Github zijn overgenomen uit het meldingenbeheersysteem (Mantis) van Geonovum. 
+De issues in Github zijn overgenomen uit het meldingenbeheersysteem (Mantis) van Geonovum. Een volledig overzicht van alle openstaande issues vind je hier: https://github.com/Geonovum/IMGeo2018/issues.
+
+De gesloten issues zijn nog steeds te raadplegen via deze link: <a href="/Geonovum/IMGeo2018/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed">is:closed</a>.
 
 De inhoud van Mantis is als volgt overgenomen:
 
