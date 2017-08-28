@@ -17,9 +17,9 @@ Dit betreft op welk onderdeel van de BGT|IMGeo standaarden deze melding is inged
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AObjectenhandboek" >Objectenhandboek</a> Het issue heeft betrekking op de afbakeningsregels zoals opgenomen in het objectenhandboek.
 
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3ALV-BGT+berichtenverkeer" >LV-BGT  berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het LV-BGT berichtenverkeer (aka verticaal koppelvlak).
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3ALV-BGT+berichtenverkeer" >LV-BGT  berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het LV-BGT berichtenverkeer (aka verticaal koppelvlak).
 
-* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AGeo-BOR+berichtenverkeer" >Geo-BOR berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het Geo-BOR berichtenverkeer (aka horizontaal koppelvlak).
+* <a href="/Geonovum/IMGeo2018/issues?q=is%3Aopen+is%3Aissue+label%3AGeo-BOR+berichtenverkeer" >Geo-BOR berichtenverkeer</a> Het issue heeft specifiek betrekking op de specificaties of het schema van het Geo-BOR berichtenverkeer (aka horizontaal koppelvlak).
 
 * <a href="/Geonovum/IMGeo2018/issues?q=is%3Aissue+is%3Aopen+label%3A%22StUF-Geo+IMGeo+berichtschema%22" >StUF-Geo IMGeo berichtschema</a> Het issue heeft betrekking op StUF-Geo IMGeo berichtschema.
 
