@@ -2,7 +2,7 @@ Het oplossen van een issue in de nieuwe versie van IMGeo gaat als volgt:
 
 **Wijzigen van de documentatie/informatiemodel.**
 
-Stap 1. Open het markdown-document van het betreffende hoofdstuk, bijvoorbeeld: [imgeo-09-objectafbakening.md](standaarden/informatiemodel/imgeo-catalogus/imgeo-09-objectafbakening.md). 
+Stap 1. Open het markdown-document van het betreffende hoofdstuk, bijvoorbeeld: [imgeo-09-objectafbakening.md](/standaarden/informatiemodel/imgeo-catalogus/imgeo-09-objectafbakening.md). 
 
 Stap 2. Klik op het pennetje/potloodje ('Edit this file') linksboven om het bestand te kunnen wijzigen. 
 
